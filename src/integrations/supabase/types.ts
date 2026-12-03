@@ -20,6 +20,7 @@ export type Database = {
           day: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           count?: number
           day?: string
@@ -48,6 +49,7 @@ export type Database = {
           submitted_at: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           assignment_id: string
           attempt_id?: string | null
@@ -120,6 +122,7 @@ export type Database = {
           updated_at: string
           video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           attachment_url?: string | null
           class_id: string
@@ -195,6 +198,7 @@ export type Database = {
           id: string
           summary: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_id?: string | null
@@ -231,6 +235,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           attempt_id?: string | null
           code: string
@@ -286,6 +291,7 @@ export type Database = {
           status: string
           student_id: string
         }
+        ComputedFields: never
         Insert: {
           class_id: string
           id?: string
@@ -330,6 +336,7 @@ export type Database = {
           media_url: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           class_id: string
@@ -383,6 +390,7 @@ export type Database = {
           teacher_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -416,6 +424,7 @@ export type Database = {
           question_id: string
           selected_option_id: string | null
         }
+        ComputedFields: never
         Insert: {
           attempt_id: string
           created_at?: string
@@ -469,6 +478,7 @@ export type Database = {
           total_questions: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string | null
           correct_count?: number
@@ -512,6 +522,7 @@ export type Database = {
           question_id: string
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -548,6 +559,7 @@ export type Database = {
           sort_order: number
           test_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -588,6 +600,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -620,6 +633,7 @@ export type Database = {
           question_id: string
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -664,6 +678,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -702,6 +717,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -747,6 +763,7 @@ export type Database = {
           username: string | null
           xp: number
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           country?: string | null
@@ -798,6 +815,7 @@ export type Database = {
           question_id: string
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -838,6 +856,7 @@ export type Database = {
           updated_at: string
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -878,17 +897,18 @@ export type Database = {
         Row: {
           key: string
           updated_at: string
-          value: Json
+          value: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           key: string
           updated_at?: string
-          value?: Json
+          value?: NonNullable<Json>
         }
         Update: {
           key?: string
           updated_at?: string
-          value?: Json
+          value?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -901,6 +921,7 @@ export type Database = {
           question_id: string
           selected_option_id: string | null
         }
+        ComputedFields: never
         Insert: {
           attempt_id: string
           created_at?: string
@@ -955,6 +976,7 @@ export type Database = {
           total_questions: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string | null
           correct_count?: number
@@ -1011,6 +1033,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: Database["public"]["Enums"]["topic_category"]
           created_at?: string
@@ -1058,6 +1081,7 @@ export type Database = {
           user_agent: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           browser?: string | null
           created_at?: string
@@ -1091,6 +1115,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1123,6 +1148,7 @@ export type Database = {
           updated_at: string
           video_url: string
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           created_at?: string
@@ -1184,6 +1210,7 @@ export type Database = {
           user_id: string
           video_id: string
         }
+        ComputedFields: never
         Insert: {
           completed?: boolean
           created_at?: string
@@ -1228,6 +1255,7 @@ export type Database = {
           topic_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -1274,7 +1302,7 @@ export type Database = {
     }
     Functions: {
       admin_list_profiles: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           avatar_url: string | null
           country: string | null
@@ -1307,7 +1335,7 @@ export type Database = {
         Returns: undefined
       }
       admin_test_overview: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           attempts: number
           avg_score: number
@@ -1334,11 +1362,14 @@ export type Database = {
         }[]
       }
       ai_quota_limit: { Args: { _uid: string }; Returns: number }
-      ai_quota_status: { Args: never; Returns: Json }
-      claim_admin_if_none: { Args: never; Returns: boolean }
-      consume_ai_quota: { Args: never; Returns: Json }
+      ai_quota_status: { Args: Record<PropertyKey, never>; Returns: Json }
+      claim_admin_if_none: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
+      consume_ai_quota: { Args: Record<PropertyKey, never>; Returns: Json }
       get_my_profile: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           avatar_url: string | null
           country: string | null
@@ -1427,7 +1458,7 @@ export type Database = {
       }
       join_class_by_code: { Args: { _code: string }; Returns: string }
       leaderboard_rows: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           full_name: string
           id: string
@@ -1440,7 +1471,7 @@ export type Database = {
           xp: number
         }[]
       }
-      refund_ai_quota: { Args: never; Returns: undefined }
+      refund_ai_quota: { Args: Record<PropertyKey, never>; Returns: undefined }
       set_initial_role: {
         Args: { _role: Database["public"]["Enums"]["app_role"] }
         Returns: boolean
@@ -1459,7 +1490,10 @@ export type Database = {
         }
         Returns: string
       }
-      touch_last_active: { Args: never; Returns: undefined }
+      touch_last_active: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       verify_certificate: {
         Args: { _code: string }
         Returns: {
